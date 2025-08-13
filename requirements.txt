@@ -1,0 +1,8 @@
+numpy
+gymnasium
+matplotlib
+wandb 
+jupyter
+tqdm
+matplotlib
+minigrid
